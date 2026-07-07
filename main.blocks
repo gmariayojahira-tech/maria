@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="lY0_7~@1CPkyr6E)C%$f" x="0" y="0"></block><block type="device_forever" id="%@|VJQT!_!OMzRS7c2ZI" x="205" y="439"><statement name="HANDLER"><block type="device_show_leds" id="_JzD,N.]`qM(+_)7aD|4"><field name="LEDS">`
+        . . . . . 
+        # # . # # 
+        # . # . # 
+        # . . . # 
+        # . . . #
+        `</field><next><block type="device_pause" id="f:?f%_f-Sn{i,rPDPSKA"><value name="pause"><shadow type="timePicker" id="9(jXP3xXgJ!B50ad#t*M"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="fni$/uAcvblO=VpZv{$H"><field name="LEDS">`
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="MQlC%Ifh=]7y)kUzOHi)"><value name="pause"><shadow type="timePicker" id=";rXF[#:6QwS`M#Mgs/P8"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="s$k]F3qg[y(GVdeg[P@O"><field name="LEDS">`
+        . # . . # 
+        . # . # . 
+        . # # . . 
+        . # . # . 
+        . # . . #
+        `</field></block></next></block></next></block></next></block></next></block></statement></block></xml>
